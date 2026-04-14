@@ -1,0 +1,119 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f5f3f7;
+  color: #333;
+}
+
+/* Contenedor dividido */
+.container {
+  display: flex;
+  height: calc(100vh - 50px); /* deja espacio para el footer */
+}
+
+.portada {
+  flex: 1;
+  background: linear-gradient(135deg, #6a0dad, #4f066d);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 10px;
+}
+
+/* Imagen en la portada */
+.portada .logo {
+  width: 120px;      /* tamaño de la imagen */
+  margin-bottom: 10px; /* espacio debajo de la imagen */
+}
+
+
+.portada h1 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+}
+
+.portada p {
+  font-size: 1.2em;
+}
+
+
+/* Formulario derecha */
+.formulario {
+  flex: 1;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px;
+}
+
+.formulario h2 {
+  color: #6a0dad;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+input, textarea {
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1em;
+}
+
+button {
+  margin-top: 15px;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button[type="submit"] {
+  background: #6a0dad;
+  color: white;
+}
+
+button[type="submit"]:hover {
+  background: #4b0082;
+}
+
+button[type="reset"] {
+  background: #ccc;
+  color: #333;
+}
+
+button[type="reset"]:hover {
+  background: #999;
+}
+
+/* Footer */
+footer {
+  background: #6a0dad;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9em;
+}
+
+/* Media Query para pantallas pequeñas */
+        @media (max-width: 600px) {
+            .container {
+                flex-direction: column; /* Apila los divs verticalmente */
+            }
+        }
